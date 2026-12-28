@@ -192,3 +192,5 @@ datasets/
 ## License
 
 Apache 2.0
+
+Made by [Kite](https://kiteml.com). To fine-tune a robot policy without your own cloud account, see [Training runs](https://docs.kiteml.com/platform-api/training-runs).
